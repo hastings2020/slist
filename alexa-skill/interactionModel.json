@@ -1,0 +1,162 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "shopping list",
+      "intents": [
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AddItemIntent",
+          "slots": [
+            {
+              "name": "item",
+              "type": "AMAZON.Food"
+            },
+            {
+              "name": "quantity",
+              "type": "AMAZON.NUMBER"
+            },
+            {
+              "name": "store",
+              "type": "StoreType"
+            }
+          ],
+          "samples": [
+            "add {item}",
+            "add {item} to my list",
+            "add {quantity} {item}",
+            "add {item} to {store}",
+            "add {quantity} {item} to {store}",
+            "put {item} on my list",
+            "I need {item}",
+            "I need to get {item}",
+            "add {item} from {store}"
+          ]
+        },
+        {
+          "name": "RemoveItemIntent",
+          "slots": [
+            {
+              "name": "item",
+              "type": "AMAZON.Food"
+            }
+          ],
+          "samples": [
+            "remove {item}",
+            "delete {item}",
+            "take {item} off my list",
+            "remove {item} from my list"
+          ]
+        },
+        {
+          "name": "CheckListIntent",
+          "slots": [
+            {
+              "name": "store",
+              "type": "StoreType"
+            }
+          ],
+          "samples": [
+            "what's on my list",
+            "what do I need",
+            "read my list",
+            "what's on my {store} list",
+            "what do I need at {store}",
+            "what do I need from {store}",
+            "show me my {store} list"
+          ]
+        },
+        {
+          "name": "LocationIntent",
+          "slots": [
+            {
+              "name": "store",
+              "type": "StoreType"
+            }
+          ],
+          "samples": [
+            "I'm at {store}",
+            "I am at {store}",
+            "I'm in {store}",
+            "I'm shopping at {store}"
+          ]
+        },
+        {
+          "name": "CompleteItemIntent",
+          "slots": [
+            {
+              "name": "item",
+              "type": "AMAZON.Food"
+            }
+          ],
+          "samples": [
+            "I got {item}",
+            "I bought {item}",
+            "mark {item} as purchased",
+            "check off {item}",
+            "I found {item}"
+          ]
+        }
+      ],
+      "types": [
+        {
+          "name": "StoreType",
+          "values": [
+            {
+              "name": {
+                "value": "Costco",
+                "synonyms": ["costco", "cosco"]
+              }
+            },
+            {
+              "name": {
+                "value": "Walmart",
+                "synonyms": ["walmart", "wal-mart"]
+              }
+            },
+            {
+              "name": {
+                "value": "Target",
+                "synonyms": ["target"]
+              }
+            },
+            {
+              "name": {
+                "value": "Whole Foods",
+                "synonyms": ["whole foods", "wholefoods"]
+              }
+            },
+            {
+              "name": {
+                "value": "Safeway",
+                "synonyms": ["safeway"]
+              }
+            },
+            {
+              "name": {
+                "value": "Trader Joe's",
+                "synonyms": ["trader joes", "trader joe", "tj"]
+              }
+            },
+            {
+              "name": {
+                "value": "Kroger",
+                "synonyms": ["kroger", "krogers"]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

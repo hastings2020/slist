@@ -1,0 +1,51 @@
+{
+  "manifest": {
+    "publishingInformation": {
+      "locales": {
+        "en-US": {
+          "summary": "Add items to your voice-enabled shopping list",
+          "examplePhrases": [
+            "Alexa, ask shopping list to add milk",
+            "Alexa, ask shopping list what's on my Costco list",
+            "Alexa, tell shopping list I'm at Trader Joe's"
+          ],
+          "name": "Voice Shopping List",
+          "description": "Manage your shopping list with voice commands. Add items, check what you need at different stores, and mark items as purchased.",
+          "keywords": [
+            "shopping",
+            "grocery",
+            "list",
+            "voice",
+            "smart shopping"
+          ]
+        }
+      },
+      "isAvailableWorldwide": true,
+      "testingInstructions": "Test by adding items, checking lists for specific stores, and marking items as complete.",
+      "category": "SHOPPING",
+      "distributionCountries": []
+    },
+    "apis": {
+      "custom": {
+        "endpoint": {
+          "uri": "arn:aws:lambda:us-east-1:XXXXXXXXXXXX:function:shopping-list-alexa"
+        },
+        "interfaces": []
+      }
+    },
+    "manifestVersion": "1.0",
+    "privacyAndCompliance": {
+      "allowsPurchases": false,
+      "usesPersonalInfo": true,
+      "isChildDirected": false,
+      "isExportCompliant": true,
+      "containsAds": false,
+      "locales": {
+        "en-US": {
+          "privacyPolicyUrl": "https://example.com/privacy",
+          "termsOfUseUrl": "https://example.com/terms"
+        }
+      }
+    }
+  }
+}
